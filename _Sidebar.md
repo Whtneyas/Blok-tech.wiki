@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Whtneyas/blok-tech/wiki/concept)
-* [Job Stories]()
+* [Job Stories](https://github.com/Whtneyas/blok-tech/wiki/story)
 * [Requirements](https://github.com/Whtneyas/blok-tech/wiki/requirements)
 * [Interface]()
 * [Design & Styling]()
