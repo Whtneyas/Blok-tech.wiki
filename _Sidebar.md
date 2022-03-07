@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/Whtneyas/blok-tech/wiki/story)
 * [Requirements](https://github.com/Whtneyas/blok-tech/wiki/requirements)
 * [Wireframes](https://github.com/Whtneyas/blok-tech/wiki/Wireframes)
-* [Interface]()
+* [Interface](https://github.com/Whtneyas/blok-tech/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
