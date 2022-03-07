@@ -2,7 +2,8 @@
 Mensen met hetzelfde hobby’s kunnen matchen. De gebruiker logt dus eerst in en krijg een lijst van hobby’s . 
 Op basis van de gekozen hobby’s krijg de gebruiker een lijst met mensen met hetzelfde hobby. 
 
-**Onderzoek naar soortgelijk apps **
+**Onderzoek naar soortgelijk apps**
+
 **Meet up**
 Meet up is een app die helpt je om mensen te vinden die het soortgelijke interesse als jij hebben. Daar kun je een carrière netwerk opbouwen . Je kan ook groepjes joinen zoals een tech groepje, mensen die graag wil lezen ect.
 
