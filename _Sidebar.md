@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/Whtneyas/blok-tech/wiki/editor)
 * [Command Line](https://github.com/Whtneyas/blok-tech/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
+* [Linters](https://github.com/Whtneyas/blok-tech/wiki/linters)
 * [Deployment](https://github.com/Whtneyas/blok-tech/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/Whtneyas/blok-tech/wiki/templating)
