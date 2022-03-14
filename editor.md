@@ -9,7 +9,7 @@
  Ik heb niet een standaard kleur voor mijn code. Ik gebruik elke dag een andere kleur. In de nacht gebruik ik de tomorrow night blue color theme **en  
  in de dag gebruik ik de default color theme van vs code. 
 
-**  Hoe gebruik ik vscode **
+## Hoe gebruik ik vscode
   * In vscode kan ik verschillende extensies geinstalleerd.
 *   Met de beautify extensie heb ik mijn code nette gemaakt door onnodig wit ruimte en volgorde van mijn code goed georganiseerd.
 *   Verschillende color themes gebruikt.
