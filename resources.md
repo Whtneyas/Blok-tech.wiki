@@ -1,2 +1,2 @@
 # Resources
-https://github.com/Whtneyas/blok-tech/wiki/resources - linters 
+https://limoserviceinneworleans.com/nl/wat-is-een-linter-hier-is-een-definitie-en-snelstartgids/ - linters 
