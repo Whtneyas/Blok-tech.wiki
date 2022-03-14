@@ -17,7 +17,7 @@
 * [Database structure](https://github.com/Whtneyas/blok-tech/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/Whtneyas/blok-tech/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [Component](https://github.com/Whtneyas/blok-tech/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
