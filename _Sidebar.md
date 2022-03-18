@@ -17,7 +17,7 @@
 * [Database structure](https://github.com/Whtneyas/blok-tech/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/Whtneyas/blok-tech/wiki/javascript)
-* [Progressive Ebnhancement](https://github.com/Whtneyas/blok-tech/wiki/progressive enhancement )
+* [Progressive Ebnhancement](https://github.com/Whtneyas/blok-tech/wiki/progressive)
 * [Component](https://github.com/Whtneyas/blok-tech/wiki/component)
 
 ## Meta 
